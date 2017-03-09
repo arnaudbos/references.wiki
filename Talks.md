@@ -1,0 +1,1 @@
+[Rich Hickey - Simple Made Easy - 2011](https://www.infoq.com/presentations/Simple-Made-Easy)
