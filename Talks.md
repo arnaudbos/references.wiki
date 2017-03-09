@@ -1,3 +1,5 @@
+[[Watch List|Watch List]]
+
 * [2011 - Rich Hickey - Simple Made Easy](https://www.infoq.com/presentations/Simple-Made-Easy)
 * [2012 - Rich Hickey - Clojure Concurrency](https://www.youtube.com/watch?v=dGVqrGmwOAw)
 * [2012 - Rich Hickey - Hammock Driven Development](https://www.youtube.com/watch?v=f84n5oFoZBc)
