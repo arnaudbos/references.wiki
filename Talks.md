@@ -2,6 +2,7 @@
 
 ### Talks
 * [2011 - Rich Hickey - Simple Made Easy](https://www.infoq.com/presentations/Simple-Made-Easy)
+* [2011 - Rich Hickey - The Language of the System](https://youtu.be/ROor6_NGIWU)
 * [2012 - Rich Hickey - Clojure Concurrency](https://www.youtube.com/watch?v=dGVqrGmwOAw)
 * [2012 - Rich Hickey - Hammock Driven Development](https://www.youtube.com/watch?v=f84n5oFoZBc)
 * [2014 - Greg Young - CQRS and Event Sourcing](https://www.youtube.com/watch?v=JHGkaShoyNs)
